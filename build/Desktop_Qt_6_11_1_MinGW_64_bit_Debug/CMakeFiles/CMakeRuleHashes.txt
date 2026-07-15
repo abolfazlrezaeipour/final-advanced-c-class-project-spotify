@@ -1,0 +1,7 @@
+# Hashes of file build rules.
+1a8a4e617b00e25611786c9dbcc5a754 .qt/rcc/qrc_first_translations.cpp
+f0af133c432b13034560f83b164c70ca CMakeFiles/first_autogen
+f0af133c432b13034560f83b164c70ca CMakeFiles/first_lrelease
+371fba2e13c8e9496dc8f43732568f38 CMakeFiles/first_lupdate
+aef880ec22fdf570fda70207e78df1e6 first_autogen/timestamp
+151df1e5d4512c0d8bd09f72c3b9bb74 first_fa_IR.qm

@@ -1,0 +1,11 @@
+set(lupdate_project_file "C:/Users/123/Documents/first/CMakeLists.txt")
+set(lupdate_translations "C:/Users/123/Documents/first/first_fa_IR.ts")
+set(lupdate_include_paths "")
+set(lupdate_sources "")
+set(lupdate_subproject_count 1)
+
+set(lupdate_subproject1_source_dir "C:/Users/123/Documents/first")
+set(lupdate_subproject1_include_paths "C:/Users/123/Documents/first/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/first_autogen/include;C:/Qt/6.11.1/mingw_64/include/QtCore;C:/Qt/6.11.1/mingw_64/include;C:/Qt/6.11.1/mingw_64/mkspecs/win32-g++;C:/Qt/6.11.1/mingw_64/include;C:/Qt/6.11.1/mingw_64/include/QtWidgets;C:/Qt/6.11.1/mingw_64/include;C:/Qt/6.11.1/mingw_64/include/QtGui;C:/Qt/6.11.1/mingw_64/include")
+set(lupdate_subproject1_sources "C:/Users/123/Documents/first/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/first_autogen/mocs_compilation.cpp;main.cpp;mainwindow.cpp;mainwindow.h;mainwindow.ui;C:/Users/123/Documents/first/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/first.exe.manifest;C:/Users/123/Documents/first/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/.qt/rcc/first_translations.qrc;C:/Users/123/Documents/first/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/first_fa_IR.qm;C:/Users/123/Documents/first/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/.qt/rcc/qrc_first_translations.cpp;C:/Users/123/Documents/first/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/first_autogen/include/ui_mainwindow.h;C:/Users/123/Documents/first/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/first_autogen/timestamp;C:/Users/123/Documents/first/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/first_fa_IR.qm.rule;C:/Users/123/Documents/first/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/.qt/rcc/qrc_first_translations.cpp.rule;C:/Users/123/Documents/first/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/first_autogen/timestamp.rule")
+set(lupdate_subproject1_excluded "")
+set(lupdate_subproject1_autogen_dir "C:/Users/123/Documents/first/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/first_autogen")
